@@ -1,0 +1,2 @@
+This a GitHub mirror of the project, which is originally hosted on Bitbucket here:
+[https://bitbucket.org/dsimbiriatin/simple-ink-launcher/wiki/Home](https://bitbucket.org/dsimbiriatin/simple-ink-launcher/wiki/Home)
